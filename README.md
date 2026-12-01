@@ -1,6 +1,6 @@
 # Kiro Crew theme: Matrix
 
-An unofficial [Kiro Crew](https://github.com/kirodotdev/KiroCrew) theme pack modeled on the computer screens in *The Matrix* (1999). Needs Kiro Crew 0.13.0 or newer.
+An unofficial [Kiro Crew](https://github.com/kirodotdev/KiroCrew) theme pack modeled on the computer screens in *The Matrix* (1999). Needs Kiro Crew 0.14.0 or newer.
 
 | Repo | What it is |
 |---|---|
