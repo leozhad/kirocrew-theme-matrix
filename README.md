@@ -138,6 +138,11 @@ The rain follows the film's rules as documented by [Rezmason/matrix](https://git
 - **Consent.** Because the pack ships sounds, Kiro Crew asks the first time you choose it, with one box per part: Sounds and Overlays (the screensaver). Change either later under Settings → Display → Theme → Experience. A part a reinstall adds stays off until you turn it on there.
 - **Idle timer.** Key presses, clicks, scrolling and keys typed in the built-in Terminal reset the timer.
 - **Reduced motion.** The screensaver does not run when the OS asks for reduced motion, the thinking cursor holds still, and no sound plays.
+- **The mute button.** Kiro Crew draws the round "Mute theme sounds" button itself, and a pack cannot move it. On a phone, in a Bot's chat, Kiro Crew pins it to the bottom-right corner, over the send button. So on screens up to 767px wide the pack gives the composer a 64px gutter on the right, and the button sits there instead. In a plain chat the button sits above the composer, so that gutter stays empty.
+
+## Changelog
+
+- **2026-12-17.** Phone layout: the composer leaves a 64px gutter on the right, so the "Mute theme sounds" button no longer covers the send button in a Bot's chat. Desktop (768px and wider) is unchanged.
 
 ## Credits and licenses
 
